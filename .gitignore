@@ -1,0 +1,5 @@
+rawData/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*.hyper
