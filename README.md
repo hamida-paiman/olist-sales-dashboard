@@ -1,4 +1,4 @@
-# Olist Sales Performance Dashboard
+# Olist Marketplace Sales Analysis
 
 An end-to-end analytics project: raw, messy transactional data → a cleaned dataset → a modeled SQL layer → a Python analysis → Tableau charts, ending in business insights a stakeholder could act on.
 
@@ -43,6 +43,6 @@ sql_modeling/
   sql_modeling.sql         staging, intermediate, and mart views
   Script-1.sql             row-count checks after loading
 tableau_data/
-  dashboard.twb            Tableau workbook
+  dashboard.twb            Tableau workbook (open in Tableau Desktop or Tableau Public)
   *.csv                    mart exports used by Tableau
 ```
